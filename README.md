@@ -43,5 +43,5 @@ The best way to get started and learn how you can build solutions based on open 
 - [Example solutions built with Open Source Cloud](https://github.com/EyevinnOSC/solutions)
 - [Javascript SDK documentation](https://js.docs.osaas.io)
 - [Open Source Cloud Developer Blog](https://dev.to/oscdev)
-- [Open Source Cloud Blog](https://blog.osaas.io)
+- [Open Source Cloud Blog](https://www.liivo.ai/news.html)
 - [Slack community](https://slack.osaas.io)
